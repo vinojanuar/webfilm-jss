@@ -1,0 +1,216 @@
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url('../assets/bckgfilm.png');
+
+    background-size:cover;
+    background-position:center;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    padding:20px 40px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.logo i{
+    color:#e50914;
+    font-size:2rem;
+}
+
+/* ================= AUTH BOX ================= */
+.auth-box{
+    width:90%;
+    max-width:450px;
+
+    background:#0f0f0f;
+
+    margin:auto;
+    padding:30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 0 30px rgba(0,0,0,0.7);
+}
+
+/* ================= TITLE ================= */
+.auth-box h2{
+    margin:15px 0;
+    color:#aaa;
+}
+
+/* ================= TABS ================= */
+.tabs{
+    display:flex;
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.tabs a{
+    flex:1;
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.tabs a:hover{
+    background:#2a2a2a;
+}
+
+.tabs .active{
+    background:#2a2a2a;
+}
+
+/* ================= SOCIAL BUTTON ================= */
+.social{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+
+    border:none;
+    border-radius:30px;
+
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    font-size:14px;
+
+    transition:0.3s;
+}
+
+.fb{
+    background:white;
+    color:black;
+}
+
+.google{
+    background:white;
+    color:black;
+}
+
+.social:hover{
+    transform:scale(1.03);
+}
+
+/* ================= DIVIDER ================= */
+.divider{
+    display:flex;
+    align-items:center;
+    margin:20px 0;
+}
+
+.divider span{
+    flex:1;
+    height:1px;
+    background:#333;
+}
+
+.divider p{
+    margin:0 10px;
+    color:#888;
+    font-size:12px;
+}
+
+/* ================= FORM ================= */
+form{
+    margin-top:10px;
+}
+
+form input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+
+    border-radius:5px;
+    border:1px solid #333;
+
+    background:#111;
+    color:white;
+
+    outline:none;
+    transition:0.3s;
+}
+
+/* Fokus input */
+form input:focus{
+    border-color:#e50914;
+}
+
+/* ROW (First & Last Name) */
+.row{
+    display:flex;
+    gap:10px;
+}
+
+/* ================= BUTTON ================= */
+.submit-btn{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+
+    background:#1f1f1f;
+    border:none;
+
+    color:white;
+    border-radius:30px;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+    background:#e50914;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+    .row{
+        flex-direction:column;
+    }
+
+    .auth-box{
+        padding:20px;
+    }
+
+    .navbar{
+        padding:20px;
+    }
+
+}
