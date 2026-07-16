@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - ESFLIX</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="container auth-page">
+
+    <nav class="navbar">
+        <a href="../page-landingpage/landingpage.html" class="logo">
+            <i class="fa-solid fa-film"></i>
+            <span>ESFLIX</span>
+        </a>
+    </nav>
+
+    <div class="auth-box">
+        <div class="tabs">
+            <a href="../page-signup/signup.html">Sign up</a>
+            <a href="#" class="active">Log in</a>
+        </div>
+
+        <h2>Log in</h2>
+        <p id="authMessage" class="auth-message" hidden></p>
+
+        <form id="loginForm">
+            <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" type="email" placeholder="Email address" required>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="submit-btn">Log in</button>
+        </form>
+
+        <p class="auth-switch">
+            Belum punya akun?
+            <a href="../page-signup/signup.html">Sign up</a>
+        </p>
+    </div>
+
+</div>
+
+<script src="../../js/auth.js"></script>
+</body>
+</html>

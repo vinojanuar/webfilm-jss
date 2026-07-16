@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - ESFLIX</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<div class="container">
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="../page-landingpage/landingpage.html" class="logo">
+                <i class="fa-solid fa-film"></i>
+                <span>ESFLIX</span>
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <a href="#" class="active">Home</a>
+            <a href="../page-browse/browse.html">Browse</a>
+        </div>
+
+        <div class="nav-right">
+            <span id="userLabel" class="user-label" hidden></span>
+            <button type="button" id="logoutBtn" class="logout-btn" hidden>Logout</button>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search movie">
+            </div>
+        </div>
+    </nav>
+
+    <section class="movies">
+        <h2 class="section-title">Film Gratis (Bisa Diputar Penuh)</h2>
+        <p class="section-note">Film domain publik dari Internet Archive — legal & gratis.</p>
+        <div class="movie-grid" id="freeGrid"></div>
+    </section>
+
+    <section class="movies">
+        <h2 class="section-title">Film Populer</h2>
+        <p class="section-note">Data dari TMDB — tombol Putar memutar trailer resmi.</p>
+        <div class="movie-grid" id="homeGrid"></div>
+    </section>
+
+</div>
+
+<script src="../../js/auth.js"></script>
+<script src="../../js/script.js"></script>
+</body>
+</html>

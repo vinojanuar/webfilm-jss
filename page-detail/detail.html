@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Film - ESFLIX</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+
+<div class="container detail-page">
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="../page-home/home.html" class="logo">
+                <i class="fa-solid fa-film"></i>
+                <span>ESFLIX</span>
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <a href="../page-home/home.html">Home</a>
+            <a href="../page-browse/browse.html">Browse</a>
+        </div>
+
+        <div class="nav-right">
+            <button type="button" class="back-btn" id="backBtn">
+                <i class="fa-solid fa-arrow-left"></i>
+                Kembali
+            </button>
+        </div>
+    </nav>
+
+    <main id="detailContent" class="detail-content">
+        <p class="detail-loading">Memuat detail film...</p>
+    </main>
+
+</div>
+
+<!-- PLAYER MODAL -->
+<div class="player-modal" id="playerModal" hidden>
+    <div class="player-modal-content">
+        <div class="player-modal-header">
+            <h3 id="playerTitle">Memutar Film</h3>
+            <button type="button" class="player-close" id="closePlayer" aria-label="Tutup">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="player-frame" id="playerFrame"></div>
+        <p class="player-note" id="playerNote">Memutar video...</p>
+    </div>
+</div>
+
+<script src="../../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse - ESFLIX</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="browse.css">
+</head>
+<body>
+
+<div class="container">
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="../page-landingpage/landingpage.html" class="logo">
+                <i class="fa-solid fa-film"></i>
+                <span>ESFLIX</span>
+            </a>
+        </div>
+
+        <div class="nav-center">
+            <a href="../page-home/home.html">Home</a>
+            <a href="#" class="active">Browse</a>
+        </div>
+
+        <div class="nav-right">
+            <span id="userLabel" class="user-label" hidden></span>
+            <button type="button" id="logoutBtn" class="logout-btn" hidden>Logout</button>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search movie">
+            </div>
+        </div>
+    </nav>
+
+    <div class="category" id="categoryFilter">
+        <button class="active" data-genre="all">All</button>
+        <button data-genre="18">Drama</button>
+        <button data-genre="53">Thriller</button>
+        <button data-genre="27">Horor</button>
+        <button data-genre="28">Action</button>
+        <button data-genre="10749">Romance</button>
+        <button data-genre="35">Comedy</button>
+        <button data-genre="9649">Mystery</button>
+    </div>
+
+    <section class="movies">
+        <h2 class="section-title">Jelajahi Film</h2>
+        <div class="movie-grid" id="browseGrid"></div>
+    </section>
+
+</div>
+
+<script src="../../js/auth.js"></script>
+<script src="../../js/script.js"></script>
+</body>
+</html>

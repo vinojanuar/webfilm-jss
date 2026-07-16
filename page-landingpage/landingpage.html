@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESFLIX</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="landingpage.css">
+</head>
+<body>
+<div class="container">
+
+    <nav class="navbar navbar-landing">
+        <div class="logo">
+            <i class="fa-solid fa-film"></i>
+            <span>ESFLIX</span>
+        </div>
+
+        <div class="nav-right">
+            <a href="../page-signup/signup.html" class="btn-daftar">Daftar</a>
+            <a href="../page-login/login.html" class="btn-login">
+                <i class="fa-solid fa-lock"></i>
+                Masuk
+            </a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Selamat Datang di ESFLIX</h1>
+        <p>Temukan film terbaik dan nikmati hiburan tanpa batas</p>
+
+        <div class="email-wrapper">
+            <div class="email-landing">
+                <input type="email" id="landingEmail" placeholder="Alamat Email Anda">
+            </div>
+            <button type="button" class="btn-masuk" id="landingMasukBtn">
+                <i class="fa-solid fa-lock"></i>
+                Masuk
+            </button>
+        </div>
+        <p id="landingMessage" class="landing-message" hidden></p>
+    </section>
+
+    <section class="trending">
+        <h2 class="section-title">Sedang Tren Sekarang</h2>
+        <div class="movie-row" id="trendingMovies"></div>
+    </section>
+
+</div>
+
+<script src="../../js/auth.js"></script>
+<script src="../../js/script.js"></script>
+</body>
+</html>
